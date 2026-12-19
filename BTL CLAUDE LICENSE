@@ -1,0 +1,70 @@
+BTL CLAUDE LICENSE
+
+Version 1.0 — All Rights Reserved
+
+Copyright (c) 2026 exeHorizon423
+
+1. License Type
+
+BTL Claude is a custom proprietary license.
+
+This project is NOT open source and is NOT distributed under any OSI-approved open-source license.
+
+2. Permitted Usage
+
+Users are permitted to:
+
+- Download the official "android-setup.sh" script from the project's GitHub Releases.
+- Provide the downloaded script to Claude AI for Android development environment setup.
+- Execute the script for personal Android APK build environment configuration.
+- Use the resulting development environment for their own Android projects.
+
+3. Restrictions
+
+Without prior written permission from the copyright holder, users may not:
+
+- Claim ownership or authorship of this project.
+- Redistribute or sell the original project or setup script.
+- Publish modified versions as official releases.
+- Remove copyright or license notices.
+- Commercially distribute the original project.
+
+4. Repository and Forking
+
+This repository primarily contains project documentation, GitHub release information, and Android setup resources.
+
+Forking the repository does not grant ownership, additional permissions, or redistribution rights.
+
+Unofficial forks are not officially supported.
+
+5. Third-Party Components
+
+All third-party software, packages, libraries, and dependencies remain subject to their respective licenses and terms.
+
+This license does not override third-party licensing conditions.
+
+6. Disclaimer
+
+This project is provided "AS IS", without warranties of any kind, to the extent permitted by applicable law.
+
+The copyright holder is not responsible for damages resulting from the use or misuse of this project, to the extent permitted by law.
+
+7. Copyright
+
+All rights not expressly granted under this license are reserved.
+
+Project: Android Environment Setup — APK Build Without PC or Termux
+
+License Name: BTL Claude License
+
+Version: 1.0
+
+Copyright Holder: exeHorizon423
+
+Open Source: No
+
+Permission: Official Release Script Usage
+
+All Rights Reserved.
+
+END OF BTL CLAUDE LICENSE.
