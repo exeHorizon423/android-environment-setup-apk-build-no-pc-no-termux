@@ -18,10 +18,11 @@ Without this access the setup will not work.
 
 ## 🔐 Give Claude internet permission
 
-1. Open **Settings > Capabilities** on claude.ai in a web browser: https://claude.ai/settings/capabilities
+1. Open **Settings > Capabilities** on claude.ai in a web browser: **https://claude.ai/settings/capabilities**
 2. Make sure code execution and **network access** are turned on.
 
-Official help page: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
+Official help page
+**[support.claude.com](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude)**
 
 What you can change depends on your plan (Team and Enterprise are controlled by the organization owner). Allow only as much access as you need.
 
@@ -45,6 +46,9 @@ Everything is downloaded from **GitHub and Ubuntu's apt repositories**, which we
 1. Give `android-setup.sh` to the AI (upload it or paste it).
 2. Ask: "Read this script, then run it as root."
 3. Ask it to report what worked and what failed.
+
+## Repo License
+**[License](https://github.com/exeHorizon423/android-environment-setup-apk-build-no-pc-no-termux?tab=License-1-ov-file)**
 
 
 ## License
