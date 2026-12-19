@@ -46,19 +46,6 @@ Everything is downloaded from **GitHub and Ubuntu's apt repositories**, which we
 2. Ask: "Read this script, then run it as root."
 3. Ask it to report what worked and what failed.
 
-## What works
-
-- Java/Kotlin APKs built against Android SDK 23
-- adb and fastboot installed
-- Android Skills plugin for Claude Code (installed, not tested on real tasks)
-
-## Known limits
-
-- Building against SDK 35/36 does not work yet (the apt `aapt2` cannot read it)
-- No Jetpack Compose or AndroidX
-- NDK is installed but not tested with a build
-- The NDK, SDK 35/36 files and x86_64 tools are **unofficial** third-party packages. Use at your own risk.
-- Not tested on a completely fresh sandbox
 
 ## License
 
